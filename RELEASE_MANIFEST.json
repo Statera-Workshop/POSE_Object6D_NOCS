@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pp_nocs_model.pth",
+      "run": "pp_nocs",
+      "sha256": "b12bd2abf9e78fcc2a551e9f2d884a21ff17f78157c0ed8b6b5b334b2bfc8b80",
+      "mb": 8.4
+    }
+  ]
+}

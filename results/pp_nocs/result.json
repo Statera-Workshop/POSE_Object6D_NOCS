@@ -1,0 +1,31 @@
+{
+  "model": "pp_nocs",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "10deg_0.1d",
+  "value": 0.984375,
+  "baseline": 0.0009765625,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.201
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 13:26:19",
+  "extra": {
+    "params": 2094593,
+    "data": "synthetic",
+    "light_reimplementation": true,
+    "seed": 777,
+    "bs": 32,
+    "simple_reference": 0.0009765625,
+    "train_min": 2.9,
+    "peak_vram_gb": 0.45,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.7615126648545265,
+  "last10_loss": 0.8902360512316227,
+  "steps": 12000,
+  "gpu_h": 0.049,
+  "end": "2026-12-30 13:29:14"
+}
