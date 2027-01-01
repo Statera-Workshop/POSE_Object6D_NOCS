@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| NOCS | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 0.984 | 7 / 7 |
+| NOCS | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 0.984 | 8 / 8 |
 
 ## Method
 
@@ -33,8 +33,9 @@ Value: share of images within 10 degrees and 0.1 object units.
 | 781 | `pp_nocs_s781` | 0.989 | 0.001 | 0.201 | 1.760 -> 0.889 | pass |
 | 782 | `pp_nocs_s782` | 0.989 | 0.001 | 0.201 | 1.783 -> 0.894 | pass |
 | 783 | `pp_nocs_s783` | 0.985 | 0.000 | 0.200 | 1.765 -> 0.892 | pass |
+| 784 | `pp_nocs_s784` | 0.993 | 0.001 | 0.201 | 1.780 -> 0.891 | pass |
 
-All 7 finished seeds: mean 0.986, range 0.984 - 0.989 (failed runs included).
+All 8 finished seeds: mean 0.987, range 0.984 - 0.993 (failed runs included).
 
 ![training loss](curve.png)
 
